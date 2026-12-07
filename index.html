@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Moja LEGO kolekcija</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/lego.css" />
+    <script src="./js/lego.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="./" aria-label="Moja LEGO kolekcija, početna stranica">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+          <span>brick<span class="brand-dot">.</span>collection</span>
+        </a>
+        <span class="header-label"><span class="status-dot"></span> MOJA KOLEKCIJA</span>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> MALI DIJELOVI, VELIKE PRIČE</div>
+          <h1 id="page-title">Sve kockice<br />na <span>jednom mjestu.</span></h1>
+          <p>Mjesto za sve setove koji čekaju da ih ponovno otkriješ.</p>
+          <a class="hero-link" href="#kolekcija">ISTRAŽI KOLEKCIJU <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="brick brick-yellow"><i></i><i></i><i></i><i></i></div>
+          <div class="brick brick-red"><i></i><i></i></div>
+          <div class="brick brick-blue"><i></i><i></i></div>
+          <div class="art-star">✳</div>
+          <div class="art-caption">GRAĐENO S LJUBAVLJU <span>♡</span></div>
+        </div>
+      </section>
+
+      <section class="collection" id="kolekcija" aria-labelledby="collection-title">
+        <div class="collection-heading">
+          <div>
+            <div class="section-kicker"><span></span> TVOJA POLICA</div>
+            <h2 id="collection-title">Kolekcija <span id="total-count" class="count-badge">—</span></h2>
+            <p>Svi tvoji setovi, na jednom mjestu.</p>
+          </div>
+          <div class="search-wrap">
+            <label for="search">Pronađi set</label>
+            <div class="search-field">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <input id="search" type="search" placeholder="Pretraži po broju seta..." autocomplete="off" />
+              <span class="search-hint">#</span>
+            </div>
+          </div>
+        </div>
+        <div class="results-bar">
+          <span id="results-label" aria-live="polite">Učitavanje kolekcije...</span>
+          <span class="results-decoration">SLOŽENO ZA TEBE <span>✳</span></span>
+        </div>
+        <div class="lego-container" id="lego-container" aria-busy="true"></div>
+        <div class="message" id="message" role="status" hidden></div>
+      </section>
+    </main>
+    <footer><span>brick<span class="brand-dot">.</span>collection</span><span>SVAKA KOCKICA IMA SVOJU PRIČU.</span><span>✳</span></footer>
+  </body>
+</html>
